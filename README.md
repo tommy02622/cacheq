@@ -1,5 +1,8 @@
 # ⚡ CacheQ — 시맨틱 캐시 기반 근거 제시 LH 청년임대 공고 Q&A
 
+> **🟢 라이브 데모 (Streamlit Community Cloud)**: <https://cacheq-fsrrujnzmgzffbaxkk9ug9.streamlit.app>
+> 무료 앱이라 12시간 무방문 시 잠들며, 첫 방문 화면의 **"Yes, get this app back up!"** 버튼을 한 번 누르면 약 1분 안에 기동합니다.
+
 **반복 질문은 캐시로 즉시, 새 질문은 근거와 함께.** LH 청약플러스 공개 공고문(LH 청년 매입임대·기숙사형 청년주택 모집공고 + Q&A)을 대상으로
 ① 하이브리드 검색(BM25 + 문자 n-gram) ② 시맨틱 캐시 ③ 근거 문장 발췌·출처 제시 ④ 근거 부족 시 솔직한 거절을 한 화면에서 보여주는 1인 프로젝트입니다.
 
@@ -151,6 +154,8 @@ streamlit run app.py          # http://localhost:8501
 - **TXT 업로드**: 사이드바에서 TXT 1개를 올리면 그 세션 메모리에서만 추가 색인(서버 저장 없음, 세션 종료 시 소멸). 민감 문서 업로드는 자제 안내.
 
 ## ☁️ Streamlit Community Cloud 배포 (약 1분)
+
+- **배포 완료 URL**: <https://cacheq-fsrrujnzmgzffbaxkk9ug9.streamlit.app> (2026-12-22 배포 · HTTP 200 · 실제 앱 렌더링 확인)
 
 1. https://share.streamlit.io → GitHub 계정으로 로그인.
 2. **New app** → Repository `tommy02622/cacheq` / Branch `main` / Main file path `app.py` → Deploy.

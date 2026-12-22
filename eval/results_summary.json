@@ -1,0 +1,1879 @@
+{
+  "generated_at": "2026-12-22 11:06:26",
+  "corpus": {
+    "n_chunks": 171,
+    "by_doc": {
+      "maeip": 77,
+      "dorm": 59,
+      "dorm_qna": 35
+    },
+    "avg_chars": 397.8,
+    "max_chars": 604,
+    "min_chars": 54
+  },
+  "embedder": {
+    "n_chunks": 171,
+    "token_vocab": 2934,
+    "char_vocab": 27066,
+    "avg_doc_tokens": 159.8,
+    "word_weight": 0.65,
+    "char_weight": 0.35
+  },
+  "goldenset": {
+    "n_questions": 28,
+    "n_answerable": 24,
+    "n_unanswerable": 4
+  },
+  "retrieval": {
+    "n_questions": 28,
+    "n_answerable": 24,
+    "n_unanswerable": 4,
+    "hit_at_1": 0.9167,
+    "hit_at_3": 1.0,
+    "hit_at_1_count": 22,
+    "hit_at_3_count": 24,
+    "abstention_accuracy": 1.0,
+    "abstention_correct": 4,
+    "answer_evidence_accuracy": 1.0,
+    "answer_evidence_correct": 28,
+    "avg_retrieval_answer_ms": 18.89,
+    "p50_retrieval_answer_ms": 22.62
+  },
+  "retrieval_items": [
+    {
+      "id": "g01",
+      "kind": "seed",
+      "question": "청년 매입임대 신청 자격이 뭐야?",
+      "answerable": true,
+      "top_chunk": "maeip-p03-c01",
+      "top_citation": "청년매입임대 공고문 p.3 · 2 입주자격 및 입주자 선정기준",
+      "top_score": 0.6861,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g02",
+      "kind": "seed",
+      "question": "청년 매입임대 보증금과 월 임대료는 얼마야?",
+      "answerable": true,
+      "top_chunk": "maeip-p02-c02",
+      "top_citation": "청년매입임대 공고문 p.2 · 1 공급개요",
+      "top_score": 0.6522,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g03",
+      "kind": "seed",
+      "question": "제출 서류 알려줘",
+      "answerable": true,
+      "top_chunk": "maeip-p06-c02",
+      "top_citation": "청년매입임대 공고문 p.6 · 4 서류제출 대상자 접수서류 안내",
+      "top_score": 1.0499,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g04",
+      "kind": "seed",
+      "question": "대학생도 신청할 수 있어?",
+      "answerable": true,
+      "top_chunk": "dorm_qna-I-q10-c01",
+      "top_citation": "기숙사형 청년주택 Q&A I-10 신청자격 관련",
+      "top_score": 0.6858,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g05",
+      "kind": "seed",
+      "question": "중복 신청 가능해?",
+      "answerable": true,
+      "top_chunk": "dorm-p01-c02",
+      "top_citation": "기숙사형 청년주택 공고문 p.1 · 공고문 안내",
+      "top_score": 0.5836,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g06",
+      "kind": "seed",
+      "question": "임대기간은 얼마야?",
+      "answerable": true,
+      "top_chunk": "dorm_qna-III-q29-c01",
+      "top_citation": "기숙사형 청년주택 Q&A III-3 임대기간, 임대조건 및 재계약 자격",
+      "top_score": 0.7318,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g07",
+      "kind": "seed",
+      "question": "언제 신청해야 해?",
+      "answerable": true,
+      "top_chunk": "maeip-p01-c02",
+      "top_citation": "청년매입임대 공고문 p.1 · 공고문 안내",
+      "top_score": 0.5465,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g08",
+      "kind": "seed",
+      "question": "소득 기준이 뭐야?",
+      "answerable": true,
+      "top_chunk": "dorm-p03-c03",
+      "top_citation": "기숙사형 청년주택 공고문 p.3 · 2 입주자격 및 입주자 선정기준",
+      "top_score": 0.9622,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g09",
+      "kind": "seed",
+      "question": "재계약 가능해?",
+      "answerable": true,
+      "top_chunk": "dorm_qna-III-q30-c01",
+      "top_citation": "기숙사형 청년주택 Q&A III-4 임대기간, 임대조건 및 재계약 자격",
+      "top_score": 0.7767,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g10",
+      "kind": "seed",
+      "question": "보증금을 늘리면 월세를 깎을 수 있어?",
+      "answerable": true,
+      "top_chunk": "dorm_qna-III-q28-c01",
+      "top_citation": "기숙사형 청년주택 Q&A III-2 임대기간, 임대조건 및 재계약 자격",
+      "top_score": 0.6304,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g11",
+      "kind": "seed",
+      "question": "기숙사형 청년주택 보증금은 얼마야?",
+      "answerable": true,
+      "top_chunk": "dorm_qna-III-q27-c01",
+      "top_citation": "기숙사형 청년주택 Q&A III-1 임대기간, 임대조건 및 재계약 자격",
+      "top_score": 0.6477,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g12",
+      "kind": "seed",
+      "question": "취업준비생도 신청 가능해?",
+      "answerable": true,
+      "top_chunk": "maeip-p03-c01",
+      "top_citation": "청년매입임대 공고문 p.3 · 2 입주자격 및 입주자 선정기준",
+      "top_score": 0.5087,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g13",
+      "kind": "seed",
+      "question": "기숙사형 MyMy서비스가 뭐야?",
+      "answerable": true,
+      "top_chunk": "dorm-p09-c02",
+      "top_citation": "기숙사형 청년주택 공고문 p.9 · 4 서류제출 대상자 접수서류 안내",
+      "top_score": 0.6523,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g14",
+      "kind": "seed",
+      "question": "서류제출대상자 발표는 언제야?",
+      "answerable": true,
+      "top_chunk": "maeip-p06-c01",
+      "top_citation": "청년매입임대 공고문 p.6 · 4 서류제출 대상자 접수서류 안내",
+      "top_score": 0.7678,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g15",
+      "kind": "seed",
+      "question": "관리비는 별도로 내야 해?",
+      "answerable": true,
+      "top_chunk": "dorm-p02-c02",
+      "top_citation": "기숙사형 청년주택 공고문 p.2 · 1 공급개요",
+      "top_score": 0.4581,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g16",
+      "kind": "paraphrase",
+      "question": "청년 매입임대 자격 요건 알려줘",
+      "answerable": true,
+      "top_chunk": "maeip-p03-c01",
+      "top_citation": "청년매입임대 공고문 p.3 · 2 입주자격 및 입주자 선정기준",
+      "top_score": 0.6851,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g17",
+      "kind": "paraphrase",
+      "question": "청년 매입임대 임대보증금이랑 월세 알려줘",
+      "answerable": true,
+      "top_chunk": "maeip-p02-c02",
+      "top_citation": "청년매입임대 공고문 p.2 · 1 공급개요",
+      "top_score": 0.6524,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g18",
+      "kind": "paraphrase",
+      "question": "무슨 서류를 제출해야 해?",
+      "answerable": true,
+      "top_chunk": "maeip-p06-c02",
+      "top_citation": "청년매입임대 공고문 p.6 · 4 서류제출 대상자 접수서류 안내",
+      "top_score": 1.0401,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g19",
+      "kind": "paraphrase",
+      "question": "소득 얼마 이하여야 해?",
+      "answerable": true,
+      "top_chunk": "maeip-p03-c03",
+      "top_citation": "청년매입임대 공고문 p.3 · 2 입주자격 및 입주자 선정기준",
+      "top_score": 0.8684,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g20",
+      "kind": "paraphrase",
+      "question": "계약 연장할 수 있나요?",
+      "answerable": true,
+      "top_chunk": "dorm_qna-III-q32-c01",
+      "top_citation": "기숙사형 청년주택 Q&A III-6 임대기간, 임대조건 및 재계약 자격",
+      "top_score": 0.7061,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g21",
+      "kind": "paraphrase",
+      "question": "몇 년 살 수 있어?",
+      "answerable": true,
+      "top_chunk": "dorm_qna-III-q29-c01",
+      "top_citation": "기숙사형 청년주택 Q&A III-3 임대기간, 임대조건 및 재계약 자격",
+      "top_score": 0.7039,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g22",
+      "kind": "paraphrase",
+      "question": "신청 기간 알려줘",
+      "answerable": true,
+      "top_chunk": "maeip-p01-c02",
+      "top_citation": "청년매입임대 공고문 p.1 · 공고문 안내",
+      "top_score": 0.555,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g23",
+      "kind": "paraphrase",
+      "question": "대학생도 신청 가능해?",
+      "answerable": true,
+      "top_chunk": "dorm_qna-I-q10-c01",
+      "top_citation": "기숙사형 청년주택 Q&A I-10 신청자격 관련",
+      "top_score": 0.7237,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g24",
+      "kind": "seed",
+      "question": "청년 매입임대 예비입주자 순번 발표는 언제야?",
+      "answerable": true,
+      "top_chunk": "maeip-p05-c03",
+      "top_citation": "청년매입임대 공고문 p.5 · 3 공급일정 및 신청방법 등",
+      "top_score": 0.6557,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "answer_mode": "extractive"
+    },
+    {
+      "id": "g25",
+      "kind": "unanswerable",
+      "question": "금천독산동 보창 월세가 얼마인가요?",
+      "answerable": false,
+      "top_chunk": "dorm_qna-III-q27-c01",
+      "top_citation": "기숙사형 청년주택 Q&A III-1 임대기간, 임대조건 및 재계약 자격",
+      "top_score": 0.1443,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "answer_mode": "abstain"
+    },
+    {
+      "id": "g26",
+      "kind": "unanswerable",
+      "question": "전세자금대출 이자 지원도 되나요?",
+      "answerable": false,
+      "top_chunk": "maeip-p15-c02",
+      "top_citation": "청년매입임대 공고문 p.15 · 6 문의처",
+      "top_score": 0.2346,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "answer_mode": "abstain"
+    },
+    {
+      "id": "g27",
+      "kind": "unanswerable",
+      "question": "이사비용 지원이 있나요?",
+      "answerable": false,
+      "top_chunk": "dorm-p16-c03",
+      "top_citation": "기숙사형 청년주택 공고문 p.16 · 부록 LH 청년기숙사 운영규정",
+      "top_score": 0.2077,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "answer_mode": "abstain"
+    },
+    {
+      "id": "g28",
+      "kind": "unanswerable",
+      "question": "청년수당은 어떻게 받아?",
+      "answerable": false,
+      "top_chunk": "dorm_qna-III-q30-c01",
+      "top_citation": "기숙사형 청년주택 Q&A III-4 임대기간, 임대조건 및 재계약 자격",
+      "top_score": 0.1079,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "answer_mode": "abstain"
+    }
+  ],
+  "cache_sweep": [
+    {
+      "threshold": 0.55,
+      "n_questions": 28,
+      "cache_hits": 9,
+      "cache_hit_rate": 0.3214,
+      "correct_cache_hits": 8,
+      "wrong_cache_hits": 1,
+      "wrong_cache_rate": 0.1111,
+      "cross_intent_hits": 1,
+      "saved_llm_calls": 9,
+      "avg_response_ms": 19.65,
+      "avg_hit_ms": 9.04,
+      "avg_miss_ms": 24.68,
+      "abstention_accuracy": 1.0,
+      "hit_at_1": 0.9167,
+      "hit_at_3": 1.0
+    },
+    {
+      "threshold": 0.65,
+      "n_questions": 28,
+      "cache_hits": 9,
+      "cache_hit_rate": 0.3214,
+      "correct_cache_hits": 8,
+      "wrong_cache_hits": 1,
+      "wrong_cache_rate": 0.1111,
+      "cross_intent_hits": 1,
+      "saved_llm_calls": 9,
+      "avg_response_ms": 19.62,
+      "avg_hit_ms": 8.98,
+      "avg_miss_ms": 24.66,
+      "abstention_accuracy": 1.0,
+      "hit_at_1": 0.9167,
+      "hit_at_3": 1.0
+    },
+    {
+      "threshold": 0.75,
+      "n_questions": 28,
+      "cache_hits": 8,
+      "cache_hit_rate": 0.2857,
+      "correct_cache_hits": 8,
+      "wrong_cache_hits": 0,
+      "wrong_cache_rate": 0.0,
+      "cross_intent_hits": 0,
+      "saved_llm_calls": 8,
+      "avg_response_ms": 20.75,
+      "avg_hit_ms": 9.97,
+      "avg_miss_ms": 25.06,
+      "abstention_accuracy": 1.0,
+      "hit_at_1": 0.9167,
+      "hit_at_3": 1.0
+    },
+    {
+      "threshold": 0.85,
+      "n_questions": 28,
+      "cache_hits": 7,
+      "cache_hit_rate": 0.25,
+      "correct_cache_hits": 7,
+      "wrong_cache_hits": 0,
+      "wrong_cache_rate": 0.0,
+      "cross_intent_hits": 0,
+      "saved_llm_calls": 7,
+      "avg_response_ms": 21.64,
+      "avg_hit_ms": 10.36,
+      "avg_miss_ms": 25.4,
+      "abstention_accuracy": 1.0,
+      "hit_at_1": 0.9167,
+      "hit_at_3": 1.0
+    },
+    {
+      "threshold": 0.95,
+      "n_questions": 28,
+      "cache_hits": 2,
+      "cache_hit_rate": 0.0714,
+      "correct_cache_hits": 2,
+      "wrong_cache_hits": 0,
+      "wrong_cache_rate": 0.0,
+      "cross_intent_hits": 0,
+      "saved_llm_calls": 2,
+      "avg_response_ms": 26.41,
+      "avg_hit_ms": 11.96,
+      "avg_miss_ms": 27.53,
+      "abstention_accuracy": 1.0,
+      "hit_at_1": 0.9167,
+      "hit_at_3": 1.0
+    }
+  ],
+  "cache_sweep_detail": {
+    "0.55": [
+      {
+        "id": "g01",
+        "cluster": "elig",
+        "hit": false,
+        "similarity": 0.0,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g02",
+        "cluster": "deposit",
+        "hit": false,
+        "similarity": 0.1605,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g03",
+        "cluster": "docs",
+        "hit": false,
+        "similarity": 0.0164,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g04",
+        "cluster": "student",
+        "hit": false,
+        "similarity": 0.0525,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g05",
+        "cluster": "dual",
+        "hit": false,
+        "similarity": 0.1231,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g06",
+        "cluster": "period",
+        "hit": false,
+        "similarity": 0.2004,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g07",
+        "cluster": "apply_when",
+        "hit": false,
+        "similarity": 0.1505,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g08",
+        "cluster": "income",
+        "hit": false,
+        "similarity": 0.1693,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g09",
+        "cluster": "renew",
+        "hit": false,
+        "similarity": 0.2673,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g10",
+        "cluster": "convert",
+        "hit": false,
+        "similarity": 0.4545,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g11",
+        "cluster": "dorm_deposit",
+        "hit": true,
+        "similarity": 0.67,
+        "matched_query": "청년 매입임대 보증금과 월 임대료는 얼마야?",
+        "cross_intent": true,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g12",
+        "cluster": "career",
+        "hit": false,
+        "similarity": 0.3062,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g13",
+        "cluster": "mydata",
+        "hit": false,
+        "similarity": 0.1489,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g14",
+        "cluster": "doc_target",
+        "hit": false,
+        "similarity": 0.0673,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g15",
+        "cluster": "manage",
+        "hit": false,
+        "similarity": 0.1244,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g16",
+        "cluster": "elig",
+        "hit": true,
+        "similarity": 0.9507,
+        "matched_query": "청년 매입임대 신청 자격이 뭐야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g17",
+        "cluster": "deposit",
+        "hit": true,
+        "similarity": 0.947,
+        "matched_query": "청년 매입임대 보증금과 월 임대료는 얼마야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g18",
+        "cluster": "docs",
+        "hit": true,
+        "similarity": 0.8936,
+        "matched_query": "제출 서류 알려줘",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g19",
+        "cluster": "income",
+        "hit": true,
+        "similarity": 0.7748,
+        "matched_query": "소득 기준이 뭐야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g20",
+        "cluster": "renew",
+        "hit": true,
+        "similarity": 0.9159,
+        "matched_query": "재계약 가능해?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g21",
+        "cluster": "period",
+        "hit": true,
+        "similarity": 0.9042,
+        "matched_query": "임대기간은 얼마야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g22",
+        "cluster": "apply_when",
+        "hit": true,
+        "similarity": 0.9134,
+        "matched_query": "언제 신청해야 해?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g23",
+        "cluster": "student",
+        "hit": true,
+        "similarity": 0.9509,
+        "matched_query": "대학생도 신청할 수 있어?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g24",
+        "cluster": "rank_announce",
+        "hit": false,
+        "similarity": 0.3995,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g25",
+        "cluster": "unans_price",
+        "hit": false,
+        "similarity": 0.1583,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g26",
+        "cluster": "unans_loan",
+        "hit": false,
+        "similarity": 0.0456,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g27",
+        "cluster": "unans_move",
+        "hit": false,
+        "similarity": 0.1847,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g28",
+        "cluster": "unans_allowance",
+        "hit": false,
+        "similarity": 0.0562,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      }
+    ],
+    "0.65": [
+      {
+        "id": "g01",
+        "cluster": "elig",
+        "hit": false,
+        "similarity": 0.0,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g02",
+        "cluster": "deposit",
+        "hit": false,
+        "similarity": 0.1605,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g03",
+        "cluster": "docs",
+        "hit": false,
+        "similarity": 0.0164,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g04",
+        "cluster": "student",
+        "hit": false,
+        "similarity": 0.0525,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g05",
+        "cluster": "dual",
+        "hit": false,
+        "similarity": 0.1231,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g06",
+        "cluster": "period",
+        "hit": false,
+        "similarity": 0.2004,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g07",
+        "cluster": "apply_when",
+        "hit": false,
+        "similarity": 0.1505,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g08",
+        "cluster": "income",
+        "hit": false,
+        "similarity": 0.1693,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g09",
+        "cluster": "renew",
+        "hit": false,
+        "similarity": 0.2673,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g10",
+        "cluster": "convert",
+        "hit": false,
+        "similarity": 0.4545,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g11",
+        "cluster": "dorm_deposit",
+        "hit": true,
+        "similarity": 0.67,
+        "matched_query": "청년 매입임대 보증금과 월 임대료는 얼마야?",
+        "cross_intent": true,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g12",
+        "cluster": "career",
+        "hit": false,
+        "similarity": 0.3062,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g13",
+        "cluster": "mydata",
+        "hit": false,
+        "similarity": 0.1489,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g14",
+        "cluster": "doc_target",
+        "hit": false,
+        "similarity": 0.0673,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g15",
+        "cluster": "manage",
+        "hit": false,
+        "similarity": 0.1244,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g16",
+        "cluster": "elig",
+        "hit": true,
+        "similarity": 0.9507,
+        "matched_query": "청년 매입임대 신청 자격이 뭐야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g17",
+        "cluster": "deposit",
+        "hit": true,
+        "similarity": 0.947,
+        "matched_query": "청년 매입임대 보증금과 월 임대료는 얼마야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g18",
+        "cluster": "docs",
+        "hit": true,
+        "similarity": 0.8936,
+        "matched_query": "제출 서류 알려줘",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g19",
+        "cluster": "income",
+        "hit": true,
+        "similarity": 0.7748,
+        "matched_query": "소득 기준이 뭐야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g20",
+        "cluster": "renew",
+        "hit": true,
+        "similarity": 0.9159,
+        "matched_query": "재계약 가능해?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g21",
+        "cluster": "period",
+        "hit": true,
+        "similarity": 0.9042,
+        "matched_query": "임대기간은 얼마야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g22",
+        "cluster": "apply_when",
+        "hit": true,
+        "similarity": 0.9134,
+        "matched_query": "언제 신청해야 해?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g23",
+        "cluster": "student",
+        "hit": true,
+        "similarity": 0.9509,
+        "matched_query": "대학생도 신청할 수 있어?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g24",
+        "cluster": "rank_announce",
+        "hit": false,
+        "similarity": 0.3995,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g25",
+        "cluster": "unans_price",
+        "hit": false,
+        "similarity": 0.1583,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g26",
+        "cluster": "unans_loan",
+        "hit": false,
+        "similarity": 0.0456,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g27",
+        "cluster": "unans_move",
+        "hit": false,
+        "similarity": 0.1847,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g28",
+        "cluster": "unans_allowance",
+        "hit": false,
+        "similarity": 0.0562,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      }
+    ],
+    "0.75": [
+      {
+        "id": "g01",
+        "cluster": "elig",
+        "hit": false,
+        "similarity": 0.0,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g02",
+        "cluster": "deposit",
+        "hit": false,
+        "similarity": 0.1605,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g03",
+        "cluster": "docs",
+        "hit": false,
+        "similarity": 0.0164,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g04",
+        "cluster": "student",
+        "hit": false,
+        "similarity": 0.0525,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g05",
+        "cluster": "dual",
+        "hit": false,
+        "similarity": 0.1231,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g06",
+        "cluster": "period",
+        "hit": false,
+        "similarity": 0.2004,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g07",
+        "cluster": "apply_when",
+        "hit": false,
+        "similarity": 0.1505,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g08",
+        "cluster": "income",
+        "hit": false,
+        "similarity": 0.1693,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g09",
+        "cluster": "renew",
+        "hit": false,
+        "similarity": 0.2673,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g10",
+        "cluster": "convert",
+        "hit": false,
+        "similarity": 0.4545,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g11",
+        "cluster": "dorm_deposit",
+        "hit": false,
+        "similarity": 0.67,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g12",
+        "cluster": "career",
+        "hit": false,
+        "similarity": 0.3062,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g13",
+        "cluster": "mydata",
+        "hit": false,
+        "similarity": 0.1489,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g14",
+        "cluster": "doc_target",
+        "hit": false,
+        "similarity": 0.0673,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g15",
+        "cluster": "manage",
+        "hit": false,
+        "similarity": 0.1244,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g16",
+        "cluster": "elig",
+        "hit": true,
+        "similarity": 0.9507,
+        "matched_query": "청년 매입임대 신청 자격이 뭐야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g17",
+        "cluster": "deposit",
+        "hit": true,
+        "similarity": 0.947,
+        "matched_query": "청년 매입임대 보증금과 월 임대료는 얼마야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g18",
+        "cluster": "docs",
+        "hit": true,
+        "similarity": 0.8936,
+        "matched_query": "제출 서류 알려줘",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g19",
+        "cluster": "income",
+        "hit": true,
+        "similarity": 0.7748,
+        "matched_query": "소득 기준이 뭐야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g20",
+        "cluster": "renew",
+        "hit": true,
+        "similarity": 0.9159,
+        "matched_query": "재계약 가능해?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g21",
+        "cluster": "period",
+        "hit": true,
+        "similarity": 0.9042,
+        "matched_query": "임대기간은 얼마야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g22",
+        "cluster": "apply_when",
+        "hit": true,
+        "similarity": 0.9134,
+        "matched_query": "언제 신청해야 해?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g23",
+        "cluster": "student",
+        "hit": true,
+        "similarity": 0.9509,
+        "matched_query": "대학생도 신청할 수 있어?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g24",
+        "cluster": "rank_announce",
+        "hit": false,
+        "similarity": 0.3995,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g25",
+        "cluster": "unans_price",
+        "hit": false,
+        "similarity": 0.1583,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g26",
+        "cluster": "unans_loan",
+        "hit": false,
+        "similarity": 0.0456,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g27",
+        "cluster": "unans_move",
+        "hit": false,
+        "similarity": 0.1847,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g28",
+        "cluster": "unans_allowance",
+        "hit": false,
+        "similarity": 0.0628,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      }
+    ],
+    "0.85": [
+      {
+        "id": "g01",
+        "cluster": "elig",
+        "hit": false,
+        "similarity": 0.0,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g02",
+        "cluster": "deposit",
+        "hit": false,
+        "similarity": 0.1605,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g03",
+        "cluster": "docs",
+        "hit": false,
+        "similarity": 0.0164,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g04",
+        "cluster": "student",
+        "hit": false,
+        "similarity": 0.0525,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g05",
+        "cluster": "dual",
+        "hit": false,
+        "similarity": 0.1231,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g06",
+        "cluster": "period",
+        "hit": false,
+        "similarity": 0.2004,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g07",
+        "cluster": "apply_when",
+        "hit": false,
+        "similarity": 0.1505,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g08",
+        "cluster": "income",
+        "hit": false,
+        "similarity": 0.1693,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g09",
+        "cluster": "renew",
+        "hit": false,
+        "similarity": 0.2673,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g10",
+        "cluster": "convert",
+        "hit": false,
+        "similarity": 0.4545,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g11",
+        "cluster": "dorm_deposit",
+        "hit": false,
+        "similarity": 0.67,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g12",
+        "cluster": "career",
+        "hit": false,
+        "similarity": 0.3062,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g13",
+        "cluster": "mydata",
+        "hit": false,
+        "similarity": 0.1489,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g14",
+        "cluster": "doc_target",
+        "hit": false,
+        "similarity": 0.0673,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g15",
+        "cluster": "manage",
+        "hit": false,
+        "similarity": 0.1244,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g16",
+        "cluster": "elig",
+        "hit": true,
+        "similarity": 0.9507,
+        "matched_query": "청년 매입임대 신청 자격이 뭐야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g17",
+        "cluster": "deposit",
+        "hit": true,
+        "similarity": 0.947,
+        "matched_query": "청년 매입임대 보증금과 월 임대료는 얼마야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g18",
+        "cluster": "docs",
+        "hit": true,
+        "similarity": 0.8936,
+        "matched_query": "제출 서류 알려줘",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g19",
+        "cluster": "income",
+        "hit": false,
+        "similarity": 0.7748,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g20",
+        "cluster": "renew",
+        "hit": true,
+        "similarity": 0.9159,
+        "matched_query": "재계약 가능해?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g21",
+        "cluster": "period",
+        "hit": true,
+        "similarity": 0.9042,
+        "matched_query": "임대기간은 얼마야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g22",
+        "cluster": "apply_when",
+        "hit": true,
+        "similarity": 0.9134,
+        "matched_query": "언제 신청해야 해?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g23",
+        "cluster": "student",
+        "hit": true,
+        "similarity": 0.9509,
+        "matched_query": "대학생도 신청할 수 있어?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g24",
+        "cluster": "rank_announce",
+        "hit": false,
+        "similarity": 0.3995,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g25",
+        "cluster": "unans_price",
+        "hit": false,
+        "similarity": 0.1583,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g26",
+        "cluster": "unans_loan",
+        "hit": false,
+        "similarity": 0.0456,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g27",
+        "cluster": "unans_move",
+        "hit": false,
+        "similarity": 0.1847,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g28",
+        "cluster": "unans_allowance",
+        "hit": false,
+        "similarity": 0.0628,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      }
+    ],
+    "0.95": [
+      {
+        "id": "g01",
+        "cluster": "elig",
+        "hit": false,
+        "similarity": 0.0,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g02",
+        "cluster": "deposit",
+        "hit": false,
+        "similarity": 0.1605,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g03",
+        "cluster": "docs",
+        "hit": false,
+        "similarity": 0.0164,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g04",
+        "cluster": "student",
+        "hit": false,
+        "similarity": 0.0525,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g05",
+        "cluster": "dual",
+        "hit": false,
+        "similarity": 0.1231,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g06",
+        "cluster": "period",
+        "hit": false,
+        "similarity": 0.2004,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g07",
+        "cluster": "apply_when",
+        "hit": false,
+        "similarity": 0.1505,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g08",
+        "cluster": "income",
+        "hit": false,
+        "similarity": 0.1693,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g09",
+        "cluster": "renew",
+        "hit": false,
+        "similarity": 0.2673,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g10",
+        "cluster": "convert",
+        "hit": false,
+        "similarity": 0.4545,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g11",
+        "cluster": "dorm_deposit",
+        "hit": false,
+        "similarity": 0.67,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g12",
+        "cluster": "career",
+        "hit": false,
+        "similarity": 0.3062,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g13",
+        "cluster": "mydata",
+        "hit": false,
+        "similarity": 0.1489,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g14",
+        "cluster": "doc_target",
+        "hit": false,
+        "similarity": 0.0673,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g15",
+        "cluster": "manage",
+        "hit": false,
+        "similarity": 0.1244,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g16",
+        "cluster": "elig",
+        "hit": true,
+        "similarity": 0.9507,
+        "matched_query": "청년 매입임대 신청 자격이 뭐야?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g17",
+        "cluster": "deposit",
+        "hit": false,
+        "similarity": 0.947,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g18",
+        "cluster": "docs",
+        "hit": false,
+        "similarity": 0.8936,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g19",
+        "cluster": "income",
+        "hit": false,
+        "similarity": 0.7748,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g20",
+        "cluster": "renew",
+        "hit": false,
+        "similarity": 0.9159,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g21",
+        "cluster": "period",
+        "hit": false,
+        "similarity": 0.9042,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g22",
+        "cluster": "apply_when",
+        "hit": false,
+        "similarity": 0.9134,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g23",
+        "cluster": "student",
+        "hit": true,
+        "similarity": 0.9509,
+        "matched_query": "대학생도 신청할 수 있어?",
+        "cross_intent": false,
+        "correct": true,
+        "mode": "extractive"
+      },
+      {
+        "id": "g24",
+        "cluster": "rank_announce",
+        "hit": false,
+        "similarity": 0.3995,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "extractive"
+      },
+      {
+        "id": "g25",
+        "cluster": "unans_price",
+        "hit": false,
+        "similarity": 0.1583,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g26",
+        "cluster": "unans_loan",
+        "hit": false,
+        "similarity": 0.0816,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g27",
+        "cluster": "unans_move",
+        "hit": false,
+        "similarity": 0.1907,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      },
+      {
+        "id": "g28",
+        "cluster": "unans_allowance",
+        "hit": false,
+        "similarity": 0.0628,
+        "matched_query": null,
+        "cross_intent": false,
+        "correct": null,
+        "mode": "abstain"
+      }
+    ]
+  }
+}

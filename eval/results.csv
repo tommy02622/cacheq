@@ -1,0 +1,6 @@
+threshold,n_questions,hit_at_1,hit_at_3,cache_hits,cache_hit_rate,correct_cache_hits,wrong_cache_hits,wrong_cache_rate,cross_intent_hits,saved_llm_calls,avg_response_ms,avg_hit_ms,avg_miss_ms,abstention_accuracy
+0.55,28,0.9167,1.0,9,0.3214,8,1,0.1111,1,9,19.65,9.04,24.68,1.0
+0.65,28,0.9167,1.0,9,0.3214,8,1,0.1111,1,9,19.62,8.98,24.66,1.0
+0.75,28,0.9167,1.0,8,0.2857,8,0,0.0,0,8,20.75,9.97,25.06,1.0
+0.85,28,0.9167,1.0,7,0.25,7,0,0.0,0,7,21.64,10.36,25.4,1.0
+0.95,28,0.9167,1.0,2,0.0714,2,0,0.0,0,2,26.41,11.96,27.53,1.0
